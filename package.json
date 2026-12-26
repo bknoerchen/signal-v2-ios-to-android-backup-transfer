@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Convert Signal iOS Chat Export (JSONL) to encrypted Signal Android Backup V2",
   "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
   "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "protobufjs": "^7.4.0"
