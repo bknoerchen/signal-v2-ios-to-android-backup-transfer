@@ -4,7 +4,8 @@
   "description": "Convert Signal iOS Chat Export (JSONL) to encrypted Signal Android Backup V2",
   "type": "module",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "wizard": "node wizard.mjs"
   },
   "license": "SEE LICENSE IN LICENSE",
   "dependencies": {

@@ -10,6 +10,8 @@
 
 ## Beginner Guide: How to Transfer Your Signal Chats from iPhone to Android
 
+> **Tip:** You can run the interactive setup wizard (`npm install && npm run wizard`) to be guided step-by-step through the whole process, or follow the manual steps below.
+
 ### What You Need
 - **Old iPhone** with Signal installed
 - **New Android phone** with Signal installed
