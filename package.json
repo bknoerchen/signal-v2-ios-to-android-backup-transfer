@@ -1,0 +1,10 @@
+{
+  "name": "signal-v2-ios-to-android-backup-transfer",
+  "version": "1.0.0",
+  "description": "Convert Signal iOS Chat Export (JSONL) to encrypted Signal Android Backup V2",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "protobufjs": "^7.4.0"
+  }
+}
